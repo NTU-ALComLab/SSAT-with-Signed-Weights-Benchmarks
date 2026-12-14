@@ -1,6 +1,6 @@
 # Benchmark Formulas for "Stochastic Boolean Satisfiability with Signed Weights"
 
-This repository contains the benchmark formulas used for the experiments in Section 7 of the paper.
+This repository contains the benchmark formulas used for the experiments in the paper "Stochastic Boolean Satisfiability with Signed Weights."
 All SSAT formulas are in SDIMACS format; the formulas for d4Max\* are in the CNF format it accepts.
 
 The unpacked formulas take about 540 MB of disk space; most of it is the planning formulas in `Exp1b_ElimSSAT_without_BDD/ToiletA`.
